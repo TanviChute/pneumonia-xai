@@ -1,0 +1,18 @@
+SAMPLE_RATE = 22050
+DURATION = 5
+N_MFCC = 40
+N_MELS = 128
+HOP_LENGTH = 512
+N_FFT = 2048
+TOP_DB = 20
+BATCH_SIZE = 32
+EPOCHS = 50
+LR = 1e-3
+WEIGHT_DECAY = 1e-4
+PATIENCE = 10
+DATA_RAW = "data/raw/"
+DATA_PROCESSED = "data/processed/"
+MODELS_DIR = "models/"
+RESULTS_DIR = "results/"
+LABEL_MAP = {"Pneumonia": 1}
+
